@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cửa hàng - FitShoes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/utils.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media-queries.css">
+    <style>
+        .shop-intro { padding: 3rem 0; text-align: center; }
+        .products-grid { gap: 2rem; }
+        .product-card { padding: 1.6rem; background: var(--white); text-align: left; }
+        .product-card img { height: 18rem; object-fit: contain; display:block; margin: 0 auto 1rem auto; }
+        .product-card h3 { margin-bottom: .5rem; }
+        .product-price { font-size:1.6rem; color:var(--primary-color); }
+        .product-old { text-decoration: line-through; margin-left:.6rem; color:var(--text-color); }
+        /* Filter button styles: white text with green background */
+        #filter-all, #filter-male, #filter-female, #filter-unisex {
+            color: #fff !important;
+            background-color: #007a5f !important; /* green */
+            border: none;
+            border-radius: 20px;
+            padding: .6rem 1rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        #filter-all:hover, #filter-male:hover, #filter-female:hover, #filter-unisex:hover{
+            background-color: #00614b !important;
+        }
+        /* product count badge style */
+        #product-count {
+            color: #fff !important;
+            background-color: #007a5f;
+            padding: .6rem 1rem;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <nav class="d-flex padding-inline justify-between align-center">
+                <div class="logo-box d-flex align-center">
+                    <img src="assets/images/nike-logo-2.png" alt="nike-logo">
+                    <h2>FitShoes</h2>
+                </div>
+                <div class="nav-links">
+                    <ul class="d-flex align-center">
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="index.html#shoes-cards-section">Cửa hàng</a></li>
+                        <li><a href="login.html">Đăng nhập</a></li>
+                    </ul>
+                </div>
+                <div class="header-actions d-flex align-center" style="gap:1rem;">
+                    <a href="cart.html" class="cart-btn" title="Giỏ hàng" style="color:var(--white);">
+                        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </div>
+                <span class="mobile-toggle-btn"><i class="fa fa-bars"></i></span>
+            </nav>
+        </header>
+
+        <main class="padding-inline">
+            <section class="max-width-center shop-intro">
+                <h1>Danh sách sản phẩm</h1>
+                <p>Chọn sản phẩm bạn thích để xem chi tiết và mua hàng.</p>
+            </section>
+
+            <section class="max-width-center">
+                <div style="display:flex; gap:1rem; align-items:center; justify-content:space-between; margin-bottom:1.6rem;">
+                    <div>
+                        <button id="filter-all" class="primary-btn" style="padding:.6rem 1rem;">Tất cả</button>
+                        <button id="filter-male" class="secondary-link" style="padding:.6rem 1rem;">Nam</button>
+                        <button id="filter-female" class="secondary-link" style="padding:.6rem 1rem;">Nữ</button>
+                        <button id="filter-unisex" class="secondary-link" style="padding:.6rem 1rem;">Unisex</button>
+                    </div>
+                    <div id="product-count" style="font-size:1.4rem; color:var(--grey-color);">Hiển thị 0 sản phẩm</div>
+                </div>
+                <div class="max-width-center d-grid grid-4-columns products-grid" id="shop-root">
+                    <!-- Product cards rendered by js/shop.js -->
+                </div>
+                <script>
+                    // show a loading message so user knows JS is running; shop.js will replace this
+                    try{
+                        const root = document.getElementById('shop-root');
+                        if(root) root.innerHTML = '<p id="loading-msg">Đang tải sản phẩm...</p>';
+                    }catch(e){/* ignore */}
+
+                    // show runtime errors on page to help debugging
+                    window.addEventListener('error', function(ev){
+                        const box = document.createElement('div');
+                        box.style.position = 'fixed';
+                        box.style.left = '1rem';
+                        box.style.top = '1rem';
+                        box.style.zIndex = 99999;
+                        box.style.background = 'rgba(255,0,0,0.9)';
+                        box.style.color = '#fff';
+                        box.style.padding = '1rem';
+                        box.style.borderRadius = '6px';
+                        box.textContent = 'JS Error: ' + (ev && ev.message ? ev.message : JSON.stringify(ev));
+                        document.body.appendChild(box);
+                    });
+                </script>
+            </section>
+        </main>
+
+        <footer class="padding-inline">
+            <div class="footer-center max-width-center">
+                <div class="footer-links-box">
+                    <h3>Cửa hàng</h3>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="https://kit.fontawesome.com/8769ee6e50.js" crossorigin="anonymous"></script>
+</body>
+</html>

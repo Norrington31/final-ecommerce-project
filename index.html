@@ -5,13 +5,14 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
 
 
 
     <!-------------------------------------------------
        Title
     -------------------------------------------------->
-    <title>Super Shoes</title>
+    <title>FitShoes</title>
 
 
     <!-------------------------------------------------
@@ -52,7 +53,13 @@
                 ----------------------------------------------------->
                 <div class="logo-box d-flex align-center">
                     <img src="assets/images/nike-logo-2.png" alt="nike-logo">
-                    <h2>Super Shoes</h2>
+                    <h2>FitShoes</h2>
+                </div>
+                <div class="header-actions d-flex align-center" style="gap:1rem;">
+                    <a href="cart.html" class="cart-btn" title="Giỏ hàng" style="color:var(--white);">
+                        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                        <span id="cart-count">0</span>
+                    </a>
                 </div>
 
                 <!---------------------------------------------------
@@ -60,12 +67,13 @@
                 ----------------------------------------------------->
                 <div class="nav-links">
                     <ul class="d-flex align-center">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#services-section">services</a></li>
-                        <li><a href="#three-banner-section">hot deals</a></li>
-                        <li><a href="#offer-section">offers</a></li>
-                        <li><a href="#brands-section">brands</a></li>
-                        <li><a href="#shoes-cards-section">shop</a></li>
+                        <li><a href="#home">Trang chủ</a></li>
+                        <li><a href="#services-section">Dịch vụ</a></li>
+                        <li><a href="#three-banner-section">Ưu đãi hot</a></li>
+                        <li><a href="#offer-section">Khuyến mãi</a></li>
+                        <li><a href="#brands-section">Thương hiệu</a></li>
+                        <li><a href="shop.html">Cửa hàng</a></li>
+                        <li><a href="login.html">Đăng nhập</a></li>
                     </ul>
                 </div>
 
@@ -103,13 +111,13 @@
             ----------------------------------------------------->
 
             <!---------------------------------------------------
-                Hero Text Start
+                    <a href="shop.html" class="footer-btn">Mua sắm ngay</a>
             ----------------------------------------------------->
             <div id="hero-text" class="padding-inline max-width-center d-flex flex-d-col justify-center align-start">
-                <h2>Har Kadam Aapke sath</h2>
-                <h1>Super Shoes</h1>
-                <h3>sign up now and get 50% off</h3>
-                <button class="hero-btn">sign up</button>
+                <h2>Đồng hành cùng bạn</h2>
+                <h1>Giày Cao Cấp</h1>
+                <h3>Đăng ký ngay để nhận ưu đãi giảm 50%</h3>
+                <button class="hero-btn" onclick="location.href='register.html'">Đăng ký</button>
             </div>
             <!---------------------------------------------------
                 Hero Text End
@@ -130,61 +138,63 @@
             <!---------------------------------------------------
                   Services Box 1
             ----------------------------------------------------->
+            <a href="service.html?id=free-shipping" class="service-link">
             <div class="service-box d-flex flex-d-col align-center justify-center text-center">
                 <span class="service-icon">
                     <i class="fa fa-plane" aria-hidden="true"></i>
                 </span>
-                <h3>Free shiping</h3>
-                <p>Join us and get the product without any shipping cost on your first order also get 10% off on your
-                    second order for minimum cost 2000</p>
+                <h3>Miễn phí vận chuyển</h3>
+                <p>Tham gia ngay để nhận miễn phí vận chuyển cho đơn hàng đầu tiên và giảm thêm 10% cho đơn hàng thứ hai có giá trị từ 2000</p>
                 <button class="service-btn d-flex align-center">
-                    click here <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
+                    Xem thêm <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
                 </button>
             </div>
+            </a>
 
             <!---------------------------------------------------
                   Services Box 2
             ----------------------------------------------------->
+            <a href="service.html?id=add-to-cart" class="service-link">
             <div class="service-box d-flex flex-d-col align-center justify-center text-center">
                 <span class="service-icon">
                     <i class="fa fa-cart-plus" aria-hidden="true"></i>
                 </span>
-                <h3>Add to cart</h3>
-                <p>Use our add to card facility to add your favourites any shipping cost on your first order also get
-                    10% off on your
-                    second order when you want</p>
+                <h3>Thêm vào giỏ hàng</h3>
+                <p>Sử dụng tính năng giỏ hàng để lưu các sản phẩm yêu thích của bạn. Đặt hàng dễ dàng và nhận nhiều ưu đãi hấp dẫn</p>
                 <button class="service-btn d-flex align-center">
-                    click here <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
+                    Xem thêm <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
                 </button>
             </div>
+            </a>
 
+            <a href="service.html?id=online-shopping" class="service-link">
             <div class="service-box d-flex flex-d-col align-center justify-center text-center">
                 <span class="service-icon">
                     <i class="fa fa-check-square" aria-hidden="true"></i>
                 </span>
-                <h3>online shopping</h3>
-                <p>Today the era of internet go ahead and any shipping cost on your first order also get 10% off on your
-                    second get disount on your first online shopping</p>
+                <h3>Mua sắm trực tuyến</h3>
+                <p>Trong thời đại công nghệ, mua sắm trực tuyến chưa bao giờ dễ dàng đến thế. Đặt hàng ngay để nhận ưu đãi đặc biệt cho khách hàng mới</p>
                 <button class="service-btn d-flex align-center">
-                    click here <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
+                    Xem thêm <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
                 </button>
             </div>
+            </a>
 
             <!---------------------------------------------------
                   Services Box 3
             ----------------------------------------------------->
+            <a href="service.html?id=fast-delivery" class="service-link">
             <div class="service-box d-flex flex-d-col align-center justify-center text-center">
                 <span class="service-icon">
                     <i class="fa fa-gift" aria-hidden="true"></i>
                 </span>
-                <h3>fast delivery</h3>
-                <p>We Always try to and get the product without any shipping cost on your first order also get 10% off
-                    on your
-                    second order and get extra discount</p>
+                <h3>Giao hàng nhanh</h3>
+                <p>Chúng tôi luôn cố gắng đem đến dịch vụ giao hàng nhanh nhất cho bạn. Đặt hàng ngay để trải nghiệm dịch vụ giao hàng chuyên nghiệp</p>
                 <button class="service-btn d-flex align-center">
-                    click here <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
+                    Xem thêm <i class="fa fa-long-arrow-left" aria-hidden="true"></i>
                 </button>
             </div>
+            </a>
 
         </section>
         <!---------------------------------------------------
@@ -201,31 +211,30 @@
                Offer Content Start (Offer left)
             ----------------------------------------------------->
             <div class="offer-content d-flex flex-d-col align-center justify-center text-center">
-                <h3>Offer of the Month</h3>
-                <h2>Visit and shop now</h2>
-                <p>Don't Miss the best offer for you similique nobis. Reprehenderit aspernatur, illum doloremque est
-                    officiis cum quibusdam join this and buy your favourite items on assured discount. </p>
+                <h3>Ưu đãi tháng này</h3>
+                <h2>Ghé thăm và mua sắm ngay</h2>
+                <p>Đừng bỏ lỡ ưu đãi tốt nhất dành cho bạn. Cơ hội để sở hữu những sản phẩm yêu thích với giá ưu đãi đặc biệt. </p>
 
                 <div class="price">
-                    <h4>$500 <span>$1000</span></h4>
+                    <h4>500.000đ <span>1.000.000đ</span></h4>
                 </div>
 
                 <div class="countdown d-flex">
                     <div class="time-box d-flex flex-d-col align-center">
                         <span class="time-digit">09</span>
-                        <span class="time-text">hours</span>
+                        <span class="time-text">Giờ</span>
                     </div>
                     <div class="time-box d-flex flex-d-col align-center">
                         <span class="time-digit">15</span>
-                        <span class="time-text">Minute</span>
+                        <span class="time-text">Phút</span>
                     </div>
                     <div class="time-box d-flex flex-d-col align-center">
                         <span class="time-digit">48</span>
-                        <span class="time-text">Seconds</span>
+                        <span class="time-text">Giây</span>
                     </div>
                 </div>
 
-                <button class="offer-btn primary-btn">shop now</button>
+                <a href="shop.html" class="offer-btn primary-btn">Mua ngay</a>
 
             </div>
 
@@ -248,9 +257,11 @@
         <section id="shoes-cards-section" class="max-width-center d-grid grid-4-columns section-shadow">
 
             <div class="shoes-card">
-                <img src="assets/images/goggles-2.png" alt="">
-                <h3>Sun Glasses</h3>
-                <h4>$15.00 <span>$29.50</span></h4>
+                <a href="product.html?id=1" class="product-link">
+                    <img src="assets/images/goggles-2.png" alt="Sun Glasses">
+                    <h3>Sun Glasses</h3>
+                    <h4>$15.00 <span>$29.50</span></h4>
+                </a>
             </div>
 
             <div class="shoes-card">
@@ -282,10 +293,10 @@
         ----------------------------------------------------->
         <section id="three-banner-section" class="max-width-center section-shadow">
 
-            <div class="three-banner three-banner-1">
-                <h2>mens running shoes</h2>
-                <h4>sing up and get 50% off</h4>
-                <button class="three-banner-btn primary-btn">sign up</button>
+                <div class="three-banner three-banner-1">
+                <h2>Giày chạy bộ nam</h2>
+                <h4>Đăng ký và nhận giảm giá 50%</h4>
+                <button class="three-banner-btn primary-btn" onclick="location.href='register.html'">Đăng ký</button>
             </div>
 
             <div class="three-banner three-banner-2 shoes-card">
@@ -295,8 +306,8 @@
             </div>
 
             <div class="three-banner three-banner-3">
-                <h1>Run Eat Sleep and Repeat</h1>
-                <button class="three-banner-btn primary-btn">shop now</button>
+                <h1>Chạy - Ăn - Ngủ và Lặp lại</h1>
+                <a href="shop.html" class="three-banner-btn primary-btn">Mua ngay</a>
             </div>
 
         </section>
@@ -312,7 +323,7 @@
 
             <div class="shoes-card">
                 <img src="assets/images/goggles-1.png" alt="">
-                <h3>Colourful Glasses</h3>
+                <h3>Kinh Mat</h3>
                 <h4>$29.00 <span>$49.00</span></h4>
             </div>
 
@@ -345,12 +356,12 @@
         ----------------------------------------------------->
         <section id="biggest-sale-section" class="padding-inline max-width-center section-shadow">
 
-            <h1>Biggest sale is here</h1>
+            <h1>Tham gia ngay de nhan uu dai tot nhat </h1>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius vitae quibusdam, eos laboriosam
                 dignissimos nam neque ab? Culpa, nostrum praesentium. Natus, repudiandae porro obcaecati earum illo ipsa
                 possimus ducimus eveniet! Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate
                 voluptates hic qui necessitatibus ipsa iure dicta laboriosam at accusamus quaerat!</p>
-            <button class="sale-btn primary-btn">shop now</button>
+            <a href="shop.html" class="sale-btn primary-btn">Mua ngay</a>
 
         </section>
         <!---------------------------------------------------
@@ -441,41 +452,41 @@
             <div class="footer-center max-width-center">
 
                 <div class="footer-links-box">
-                    <h3>shops</h3>
+                    <h3>Cửa hàng</h3>
                     <ul>
-                        <li><a href="#">men</a></li>
-                        <li><a href="#">women</a></li>
-                        <li><a href="#">new garments</a></li>
-                        <li><a href="#">blogs</a></li>
-                        <li><a href="#">trending</a></li>
-                        <li><a href="#">top brands</a></li>
+                        <li><a href="#">Nam</a></li>
+                        <li><a href="#">Nữ</a></li>
+                        <li><a href="#">Sản phẩm mới</a></li>
+                        <li><a href="#">Tin tức</a></li>
+                        <li><a href="#">Xu hướng</a></li>
+                        <li><a href="#">Thương hiệu nổi bật</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-links-box">
-                    <h3>Information</h3>
+                    <h3>Thông tin</h3>
                     <ul>
-                        <li><a href="#">home</a></li>
-                        <li><a href="#">services</a></li>
-                        <li><a href="#">offers</a></li>
-                        <li><a href="#">gallery</a></li>
-                        <li><a href="#">top brands</a></li>
+                        <li><a href="#">Trang chủ</a></li>
+                        <li><a href="#">Dịch vụ</a></li>
+                        <li><a href="#">Khuyến mãi</a></li>
+                        <li><a href="#">Thư viện ảnh</a></li>
+                        <li><a href="#">Thương hiệu hàng đầu</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-links-box">
-                    <h3>brands</h3>
+                    <h3>Thương hiệu</h3>
                     <ul>
-                        <li><a href="#">nike</a></li>
-                        <li><a href="#">action</a></li>
-                        <li><a href="#">adidas</a></li>
-                        <li><a href="#">flite</a></li>
-                        <li><a href="#">jordan</a></li>
+                        <li><a href="#">Nike</a></li>
+                        <li><a href="#">Action</a></li>
+                        <li><a href="#">Adidas</a></li>
+                        <li><a href="#">Flite</a></li>
+                        <li><a href="#">Jordan</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-links-box">
-                    <h3>stay connected</h3>
+                    <h3>Kết nối với chúng tôi</h3>
 
                     <!-------------------------------------------------------
                          Social Media Accounts Icons
@@ -499,7 +510,7 @@
                         </a>
 
                     </div>
-                    <button class="footer-btn">shop now</button>
+                    <button class="footer-btn">Mua sắm ngay</button>
                 </div>
 
             </div>
@@ -522,6 +533,7 @@
        Link External Custom Js Files
    ----------------------------------------------------->
     <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
 
 
     <!---------------------------------------------------

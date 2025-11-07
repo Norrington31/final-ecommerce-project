@@ -53,6 +53,7 @@
 
 .primary-btn {
     background-color: var(--primary-color);
+    color: var(--white); /* ensure anchor buttons like 'Mua ngay' have white text */
 }
 
 @media (hover:hover) {

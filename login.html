@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Đăng nhập - FitShoes</title>
+    <link rel="stylesheet" href="css/utils.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .auth-container { max-width:480px; margin:4rem auto; background:var(--white); padding:2.4rem; border-radius:8px; box-shadow:0 6px 30px rgba(0,0,0,0.07);} 
+        .auth-container h1 { text-align:center; margin-bottom:1rem; }
+        .form-row { margin-bottom:1.2rem; }
+        label { display:block; margin-bottom:.4rem; font-weight:600; }
+        input[type="email"], input[type="password"] { width:100%; padding: .9rem 1rem; border-radius:6px; border:1px solid #e6e6e6; font-size:1.4rem; }
+        .error { color:#d32f2f; font-size:1.2rem; margin-top:.4rem; }
+        .submit-row { text-align:center; margin-top:1.6rem; }
+        .small-note { font-size:1.2rem; color:var(--grey-color); margin-top:.6rem; text-align:center; }
+    </style>
+</head>
+<body>
+    <div class="padding-inline">
+        <div class="auth-container">
+            <h1>Đăng nhập</h1>
+            <form id="login-form" novalidate>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                    <div class="error" id="err-email"></div>
+                </div>
+                <div class="form-row">
+                    <label for="password">Mật khẩu</label>
+                    <input id="password" name="password" type="password" placeholder="Mật khẩu" required>
+                    <div class="error" id="err-password"></div>
+                </div>
+                <div class="submit-row">
+                    <button type="submit" class="primary-btn">Đăng nhập</button>
+                </div>
+                <p class="small-note">Bạn chưa có tài khoản? <a href="register.html">Đăng ký</a></p>
+                <div style="text-align:center; margin-top:1rem;">
+                    <a href="index.html" class="secondary-link" style="padding:.6rem 1rem; border-radius:6px; background:transparent;">Trở về trang chủ</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+    <script src="https://kit.fontawesome.com/8769ee6e50.js" crossorigin="anonymous"></script>
+</body>
+</html>
